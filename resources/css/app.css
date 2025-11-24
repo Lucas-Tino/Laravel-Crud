@@ -1,0 +1,26 @@
+
+
+.bg-darkblue {
+    background-color: #001f4d;
+}
+
+.bg-brightblue {
+    background-color: #003c8c;
+}
+
+.pagination .page-item .page-link {
+    color: #ffcc00;
+    background: #003c8c;
+    border: 1px solid #ffcc00;
+}
+.pagination .page-item.active .page-link {
+    background: #ffcc00;
+    color: #003c8c;
+    border-color: #ffcc00;
+    font-weight: bold;
+}
+.pagination .page-item.disabled .page-link {
+    color: #ffcc00;
+    background: #001f4d;
+    border-color: #ffcc00;
+}
