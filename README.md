@@ -1,59 +1,55 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<b><h1>Crud e Middleware com Laravel</h1></b>
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<h2>Banco de dados:</h2>  
+<img width="1133" height="340" alt="image" src="https://github.com/user-attachments/assets/312b86b0-1c83-4574-a1db-84e75d1416b6" /><br>
+<img width="1062" height="373" alt="image" src="https://github.com/user-attachments/assets/92a0fa4e-b2fa-46cf-aa6e-61cac6ebdc45" /><br>
+<img width="1136" height="291" alt="image" src="https://github.com/user-attachments/assets/197d62d0-aa27-4645-9d0d-42ded0c177a8" /><br>
 
-## About Laravel
+<h2>Arquivo Middleware:</h2>  
+<img width="946" height="470" alt="image" src="https://github.com/user-attachments/assets/1aa9cc87-d54d-4b2a-91f8-922067ae1d17" /><br>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<h2>Login:</h2>  
+- O usuário não pode acessar telas do crud sem fazer login, então todos os botões levam à tela de login.  
+<img width="1919" height="989" alt="image" src="https://github.com/user-attachments/assets/1a1cc6ae-e864-4345-951c-192fc3933e19" /><br>
+<br>
+- Preenchimento dos dados:  
+<img width="1919" height="984" alt="image" src="https://github.com/user-attachments/assets/a15b0e20-24c2-4bcf-a22f-7abe8990922d" /><br>
+<br>
+- O botão no canto superior direito muda para o nome do usuário e ele pode acessar as páginas  
+<img width="1919" height="981" alt="image" src="https://github.com/user-attachments/assets/78945592-57a2-4a0b-aefc-99daeb78fbf2" /><br>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<h2>Operações CRUD:</h2>  
+- Tela de lista inicialmente:  
+<img width="1919" height="936" alt="image" src="https://github.com/user-attachments/assets/91b9148f-3ffc-4c72-ae86-8281bfa92c66" /><br>
+<br>
+- Cadastro de um filme:  
+<img width="1919" height="982" alt="image" src="https://github.com/user-attachments/assets/118a2c9b-cc22-4f28-9538-1172a70c531e" /><br>
+<br>
+- Tela de lista após o cadastro:  
+<img width="1919" height="938" alt="image" src="https://github.com/user-attachments/assets/33bea81e-b488-41d3-a5e5-8d738eca3b9d" /><br>
+<br>
+- Banco de dados após o cadastro:  
+<img width="1093" height="388" alt="image" src="https://github.com/user-attachments/assets/c94c882a-33da-4b3e-bcd3-d838325e2421" /><br>
+<br>
+- Atualização de um filme:  
+<img width="1919" height="977" alt="image" src="https://github.com/user-attachments/assets/7c042766-e0d7-495a-aaab-bb0fdd2dcc62" /><br>
+<br>
+- Tela de lista após a atualização:  
+<img width="1919" height="934" alt="image" src="https://github.com/user-attachments/assets/72c4a4a8-be30-4080-8597-59bbb6844b86" /><br>
+<br>
+- Banco de dados após a atualização:  
+<img width="1043" height="387" alt="image" src="https://github.com/user-attachments/assets/b62fe9a5-540d-43e8-8bac-4eb07c511622" /><br>
+<br>
+- Tela de lista após excluir o registro:  
+<img width="1919" height="986" alt="image" src="https://github.com/user-attachments/assets/442f586c-e6d6-4949-93b8-e924be2de020" /><br>
+<br>
+- Banco de dados após excluir o registro:  
+<img width="1032" height="360" alt="image" src="https://github.com/user-attachments/assets/61fa5833-0322-4da7-b0be-d94399723730" /><br>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+<h2>Pesquisa por filme:</h2>  
+- Inserindo um termo na barra de pesquisa:  
+<img width="1919" height="982" alt="image" src="https://github.com/user-attachments/assets/847998e2-faf1-4559-81cf-2352fb297848" /><br>
+<br>
+- Resultado da busca:  
+<img width="1919" height="937" alt="image" src="https://github.com/user-attachments/assets/c003fc6c-b8a4-448a-87a7-c1d6e9e8a700" />
 
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
-
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
